@@ -17,6 +17,7 @@ body{font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;backgro
 .hd p{margin:0;color:var(--mute)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:20px;width:100%;justify-content:center}
 .card{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px 24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:transform .18s,border-color .18s}
+#home .cards > .card{background-color:color-mix(in srgb,var(--panel) 60%,transparent)}
 .card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--brand),var(--accent))}
 .card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--accent)}
 .card:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
